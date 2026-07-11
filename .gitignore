@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Data & embeddings (великі файли, не комітити)
+arxiv-metadata-oai-snapshot.json
+data/
+embeddings/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store

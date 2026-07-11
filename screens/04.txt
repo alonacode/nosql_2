@@ -1,0 +1,103 @@
+(.venv) (base) ➜  nosql_2 git:(main) ✗ python scripts/04_search.py
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+
+=== Семантичний пошук: 'teaching machines to recognize objects in pictures' ===
+1. [0.8600] Pattern Recognition Theory of Mind (cs.AI, 2009.0)
+    I propose that pattern recognition, memorization and processing are key
+concepts that can be a principle set for the theoretical modeling of the mind
+function. Most of the questions about the mind fun...
+2. [0.8594] Pattern Recognition and Memory Mapping using Mirroring Neural Networks (cs.AI, 2008.0)
+    In this paper, we present a new kind of learning implementation to recognize
+the patterns using the concept of Mirroring Neural Network (MNN) which can
+extract information from distinct sensory input ...
+3. [0.8516] Recognition of Regular Shapes in Satelite Images (cs.CV, 2010.0)
+    This paper has been withdrawn by the author ali pourmohammad....
+4. [0.8445] Classification of Cell Images Using MPEG-7-influenced Descriptors and
+  Support Vector Machines in Cell Morphology (stat.AP, 2008.0)
+    Counting and classifying blood cells is an important diagnostic tool in
+medicine. Support Vector Machines are increasingly popular and efficient and
+could replace artificial neural network systems. He...
+5. [0.8399] A new model of artificial neuron: cyberneuron and its use (cs.NE, 2009.0)
+    This article describes a new type of artificial neuron, called the authors
+"cyberneuron". Unlike classical models of artificial neurons, this type of
+neuron used table substitution instead of the oper...
+
+=== Приклад A (RL, cs.LG, >=2019): 'reinforcement learning agents' ===
+1. [0.7633] On the Dual Formulation of Boosting Algorithms (cs.LG, 2023.0)
+    We study boosting algorithms from a new perspective. We show that the
+Lagrange dual problems of AdaBoost, LogitBoost and soft-margin LPBoost with
+generalized hinge loss are all entropy maximization pr...
+2. [0.7549] Dependence Structure Estimation via Copula (cs.LG, 2019.0)
+    Dependence strucuture estimation is one of the important problems in machine
+learning domain and has many applications in different scientific areas. In
+this paper, a theoretical framework for such es...
+3. [0.7480] A tutorial on conformal prediction (cs.LG, 2019.0)
+    Conformal prediction uses past experience to determine precise levels of
+confidence in new predictions. Given an error probability $\epsilon$, together
+with a method that makes a prediction $\hat{y}$ ...
+4. [0.7466] Domain Adaptation: Learning Bounds and Algorithms (cs.LG, 2023.0)
+    This paper addresses the general problem of domain adaptation which arises in
+a variety of applications where the distribution of the labeled sample
+available somewhat differs from that of the test da...
+5. [0.7375] Neural Modeling and Control of Diesel Engine with Pollution Constraints (cs.LG, 2019.0)
+    The paper describes a neural approach for modelling and control of a
+turbocharged Diesel engine. A neural model, whose structure is mainly based on
+some physical equations describing the engine behavi...
+
+=== Приклад B (до 2015, будь-яка категорія): 'reinforcement learning agents' ===
+1. [0.8819] Multi-Agent Reinforcement Learning and Genetic Policy Sharing (cs.MA, 2008.0)
+    The effects of policy sharing between agents in a multi-agent dynamical
+system has not been studied extensively. I simulate a system of agents
+optimizing the same task using reinforcement learning, to...
+2. [0.8801] Time Hopping technique for faster reinforcement learning in simulations (cs.AI, 2011.0)
+    This preprint has been withdrawn by the author for revision...
+3. [0.8797] Multi-Agent Modeling Using Intelligent Agents in the Game of Lerpa (cs.MA, 2007.0)
+    Game theory has many limitations implicit in its application. By utilizing
+multiagent modeling, it is possible to solve a number of problems that are
+unsolvable using traditional game theory. In this ...
+4. [0.8722] Eligibility Propagation to Speed up Time Hopping for Reinforcement
+  Learning (cs.AI, 2009.0)
+    A mechanism called Eligibility Propagation is proposed to speed up the Time
+Hopping technique used for faster Reinforcement Learning in simulations.
+Eligibility Propagation provides for Time Hopping s...
+5. [0.8712] Social Learning Methods in Board Games (cs.AI, 2008.0)
+    This paper discusses the effects of social learning in training of game
+playing agents. The training of agents in a social context instead of a
+self-play environment is investigated. Agents that use t...
+
+--- Порівняння A і B ---
+Приклад A обмежує видачу свіжими статтями конкретної підобласті ML, тому
+результати відображають сучасну термінологію (deep RL, policy gradients тощо).
+Приклад B шукає серед старіших робіт без обмеження категорії, тому можуть
+з'явитися суміжні напрямки (control theory, robotics), що використовували
+термін 'reinforcement learning' ще до буму deep learning.
+
+=== Порівняння метрик для запиту: 'teaching machines to recognize objects in pictures' ===
+
+--- Топ-5 за Cosine similarity ---
+1. [0.8606] Pattern Recognition Theory of Mind (cs.AI, 2009)
+2. [0.8604] Pattern Recognition and Memory Mapping using Mirroring Neural Networks (cs.AI, 2008)
+3. [0.8514] Recognition of Regular Shapes in Satelite Images (cs.CV, 2010)
+4. [0.8438] Classification of Cell Images Using MPEG-7-influenced Descriptors and
+  Support Vector Machines in Cell Morphology (stat.AP, 2008)
+5. [0.8387] A new model of artificial neuron: cyberneuron and its use (cs.NE, 2009)
+
+--- Топ-5 за Dot product ---
+1. [0.8606] Pattern Recognition Theory of Mind (cs.AI, 2009)
+2. [0.8604] Pattern Recognition and Memory Mapping using Mirroring Neural Networks (cs.AI, 2008)
+3. [0.8514] Recognition of Regular Shapes in Satelite Images (cs.CV, 2010)
+4. [0.8438] Classification of Cell Images Using MPEG-7-influenced Descriptors and
+  Support Vector Machines in Cell Morphology (stat.AP, 2008)
+5. [0.8387] A new model of artificial neuron: cyberneuron and its use (cs.NE, 2009)
+
+--- Топ-5 за L2 distance ---
+1. [0.5280] Pattern Recognition Theory of Mind (cs.AI, 2009)
+2. [0.5284] Pattern Recognition and Memory Mapping using Mirroring Neural Networks (cs.AI, 2008)
+3. [0.5451] Recognition of Regular Shapes in Satelite Images (cs.CV, 2010)
+4. [0.5590] Classification of Cell Images Using MPEG-7-influenced Descriptors and
+  Support Vector Machines in Cell Morphology (stat.AP, 2008)
+5. [0.5680] A new model of artificial neuron: cyberneuron and its use (cs.NE, 2009)
+
+Cosine top-5 == Dot product top-5: True
+L2 top-5 == Cosine top-5: True
+

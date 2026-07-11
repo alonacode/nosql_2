@@ -1,0 +1,136 @@
+(.venv) (base) ➜  nosql_2 git:(main) ✗ python scripts/05_chunking.py
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Вибрано 30 статей із найдовшими анотаціями (від 291 до 325 слів)
+Створюємо індекс 'arxiv-chunks-fixed'...
+Створюємо індекс 'arxiv-chunks-semantic'...
+
+[fixed] Всього чанків: 210
+Batches: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [03:34<00:00, 53.72s/it]
+Завантаження (fixed): 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:03<00:00,  1.58s/it]
+
+[semantic] Всього чанків: 199
+Batches: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [03:05<00:00, 46.27s/it]
+Завантаження (semantic): 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:02<00:00,  2.57s/it]
+
+########## Запит: 'generative adversarial networks for image synthesis' ##########
+
+--- Топ-5 (FIXED) ---
+1. [0.7845] Pedestrian Traffic: on the Quickest Path (chunk #6.0)
+    unrealistic artifacts, as naive flood fill metrics deviate considerably from the Euclidean metric and in this respect yield large errors, b) do this with limited computational effort, and c) keep agen...
+2. [0.7779] Animation of virtual mannequins, robot-like simulation or motion
+  captures (chunk #6.0)
+    The result of this work validates solutions through the digital mock-up; it can be applied to simulate maintenability and mountability tasks....
+3. [0.7718] A weight function theory of zero order basis function interpolants and smoothers (chunk #6.0)
+    the basis func has large enough supp wrt. the data region then we show the order of converg of the interpol is 1. **Ch12: Exten ops derived based on Wloka; assumes rectangle condit....
+4. [0.7715] From a set of parts to an indivisible whole. Part II: Operations in an
+  open comparative mode (chunk #6.0)
+    strictly constant and linearly increases as the difference in HP values of the clones decreases. This new approach to knowledge representation is demonstrated on the example of population pyramids of ...
+5. [0.7698] Animation of virtual mannequins, robot-like simulation or motion
+  captures (chunk #5.0)
+    constraints related to the evolution of human virtual in its environment on the basis of data resulting from motion capture system. An approach using of the virtual guides was developed to allow to th...
+
+--- Топ-5 (SEMANTIC) ---
+1. [0.7954] Logarithms and Square Roots of Real Matrices (chunk #3.0)
+    Such methods play an important role in the log-Euclidean framework due to Arsigny, Fillard, Pennec and Ayache and its applications to medical imaging....
+2. [0.7893] Animation of virtual mannequins, robot-like simulation or motion
+  captures (chunk #5.0)
+    In the case of the second approach, we worked with the CEA and EADS/CCR
+to solve the constraints related to the evolution of human virtual in its
+environment on the basis of data resulting from motion...
+3. [0.7806] Branching-time model checking of one-counter processes (chunk #3.0)
+    To
+obtain the latter result, we employ two results from complexity theory: (i)
+Converting a natural number in Chinese remainder presentation into binary
+presentation is in logspace-uniform NC^1 and (i...
+4. [0.7782] Animation of virtual mannequins, robot-like simulation or motion
+  captures (chunk #2.0)
+    The simulation of human tasks can be carried out either by
+robot-like simulation or by simulation by motion capture. This paper presents
+some results on the both two methods....
+5. [0.7747] Coding for Two-User SISO and MIMO Multiple Access Channels (chunk #3.0)
+    Hence, such a labelling scheme can be used systematically
+to construct trellis code pairs for a two-user GMAC to achieve sum rates close
+to the sum capacity of the channel....
+
+########## Запит: 'attention mechanisms in transformer architectures' ##########
+
+--- Топ-5 (FIXED) ---
+1. [0.8055] From a set of parts to an indivisible whole. Part II: Operations in an
+  open comparative mode (chunk #6.0)
+    strictly constant and linearly increases as the difference in HP values of the clones decreases. This new approach to knowledge representation is demonstrated on the example of population pyramids of ...
+2. [0.7885] Branching-time model checking of one-counter processes (chunk #6.0)
+    one of the target states is arbitrarily close to 1. This improves a previously known lower bound for every level of the Boolean hierarchy by Brazdil et al....
+3. [0.7759] From a set of parts to an indivisible whole. Part II: Operations in an
+  open comparative mode (chunk #1.0)
+    certain hypothesis. The CE provides a capability to analyze data from a specific standpoint, e.g. from a viewpoint of a certain object. The CE is constructed from two identical copies of a query objec...
+4. [0.7733] Pedestrian Traffic: on the Quickest Path (chunk #5.0)
+    is not increased by 1, but by a larger value, if it is occupied by an agent. This idea may be an obvious one, however, the tricky part - and therefore in a strict sense the contribution of this work -...
+5. [0.7732] The Impact of New Technologies in Public Financial Management and
+  Performance: Agenda for Public Financial Management Reformance in the Context
+  of Global Best Practices (chunk #4.0)
+    as illustrations of how ICT can be employed in order to improve the end-result of each one of them. We believe that a high efficiency of each phase will produce a high global efficiency. It should be ...
+
+--- Топ-5 (SEMANTIC) ---
+1. [0.8135] From a set of parts to an indivisible whole. Part II: Operations in an
+  open comparative mode (chunk #6.0)
+    This new
+approach to knowledge representation is demonstrated on the example of
+population pyramids of 220 countries....
+2. [0.8071] A weight function theory of zero order basis function interpolants and smoothers (chunk #6.0)
+    **Ch12: Exten ops derived based on Wloka; assumes rectangle condit....
+3. [0.7876] The Impact of New Technologies in Public Financial Management and
+  Performance: Agenda for Public Financial Management Reformance in the Context
+  of Global Best Practices (chunk #4.0)
+    We believe that a high
+efficiency of each phase will produce a high global efficiency. It should be
+noted however that the effectiveness of any system is highly dependent on the
+human engagement in th...
+4. [0.7867] Branching-time model checking of one-counter processes (chunk #6.0)
+    This improves a previously known lower bound
+for every level of the Boolean hierarchy by Brazdil et al....
+5. [0.7841] From a set of parts to an indivisible whole. Part II: Operations in an
+  open comparative mode (chunk #1.0)
+    from a viewpoint of a certain
+object. The CE is constructed from two identical copies of a query object, and
+its functioning mechanism involves: a hypothesis-parameter (HP) and
+infothyristor (IT). HP ...
+
+########## Запит: 'convergence guarantees in optimization algorithms' ##########
+
+--- Топ-5 (FIXED) ---
+1. [0.8455] A weight function theory of zero order basis function interpolants and smoothers (chunk #3.0)
+    are locally Sobolev spaces. **Ch6 A non-param variat smoothing problem studied with special interest in converge of smoother to its data func. This smoother is the min norm interpol stabilized by a sm...
+2. [0.8227] A note on the data-driven capacity of P2P networks (chunk #4.0)
+    resolved in polynomial time. We also design a heuristic algorithm in order to compute a suboptimal solution in a reasonable time. This algorithm requires only a local knowledge from nodes, so it shoul...
+3. [0.8148] A note on the data-driven capacity of P2P networks (chunk #5.0)
+    experiments featuring different network sizes and network densities. On large networks, we compare our heuristic and its variants with a genetic algorithm and show that our heuristic computes the bett...
+4. [0.8130] On the Degrees of Freedom of Finite State Compound Wireless Networks -
+  Settling a Conjecture by Weingarten et. al (chunk #3.0)
+    outer bound -and not the inner bound- of Weingarten et. al. is tight. For the real setting (all signals, noise and channel coefficients are real variables) we completely characterize the DoF, once aga...
+5. [0.8129] A note on the data-driven capacity of P2P networks (chunk #3.0)
+    the number of nodes receiving the data is maximized while the uplink capacities of the peers are not exceeded. We show that the problem is NP-complete, and provide a linear programming decomposition d...
+
+--- Топ-5 (SEMANTIC) ---
+1. [0.8499] A weight function theory of zero order basis function interpolants and smoothers (chunk #3.0)
+    **Ch6 A non-param variat smoothing problem studied with special interest in converge of smoother to its data func. This smoother is the min norm interpol stabilized by a smoothing coeff.**Ch7: A non-p...
+2. [0.8246] Bounded Mean-Delay Throughput and Non-Starvation Conditions in Aloha
+  Network (chunk #6.0)
+    Specifically, we propose a quantitative definition for starvation and show that
+the conditions to guarantee bounded mean delay and non-starved operation are
+one of the same, thus uniting these two not...
+3. [0.8231] On the Degrees of Freedom of Finite State Compound Wireless Networks -
+  Settling a Conjecture by Weingarten et. al (chunk #2.0)
+    In
+the complex setting (all signals, noise, and channel coefficients are complex
+variables) we solve a few cases to find that the outer bound -and not the inner
+bound- of Weingarten et. al. is tight....
+4. [0.8185] On the Degrees of Freedom of Finite State Compound Wireless Networks -
+  Settling a Conjecture by Weingarten et. al (chunk #3.0)
+    For the real setting (all signals, noise
+and channel coefficients are real variables) we completely characterize the
+DoF, once again proving that the outer bound of Weingarten et. al. is tight. We
+als...
+5. [0.8178] A note on the data-driven capacity of P2P networks (chunk #4.0)
+    This algorithm requires only a local
+knowledge from nodes, so it should support distributed implementations. We analyze both problems through a series of simulation experiments featuring
+different net...

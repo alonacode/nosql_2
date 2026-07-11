@@ -1,0 +1,47 @@
+(.venv) (base) ➜  nosql_2 git:(main) ✗ python scripts/01_prepare_data.py
+Читаємо датасет: 147176it [00:02, 62985.44it/s]
+
+Завантажено статей: 10000, пропущено: 137176
+
+Розподіл за категоріями (топ-10):
+category
+cs.IT      1985
+math.NA     603
+cs.DS       524
+cs.NI       474
+cs.LO       431
+cs.AI       409
+cs.DM       362
+cs.CR       346
+cs.OH       345
+cs.CC       317
+Name: count, dtype: int64
+
+Розподіл за роками:
+year
+2007    1276
+2008    2529
+2009    2907
+2010     540
+2011     468
+2012     143
+2013     125
+2014      49
+2015     345
+2016     552
+2017      18
+2018      12
+2019      49
+2020      24
+2021      19
+2022      12
+2023       6
+2024      42
+2025       5
+2026     879
+Name: count, dtype: int64
+
+Приклад запису:
+{'id': '0704.0002', 'title': 'Sparsity-certifying Graph Decompositions', 'abstract': 'We describe a new algorithm, the $(k,\\ell)$-pebble game with colors, and use\nit obtain a characterization of the family of $(k,\\ell)$-sparse graphs and\nalgorithmic solutions to a family of problems concerning tree decompositions of\ngraphs. Special instances of sparse graphs appear in rigidity theory and have\nreceived increased attention in recent years. In particular, our colored\npebbles generalize and strengthen the previous results of Lee and Streinu and\ngive a new proof of the Tutte-Nash-Williams characterization of arboricity. We\nalso present a new decomposition that certifies sparsity based on the\n$(k,\\ell)$-pebble game with colors. Our work also exposes connections between\npebble game algorithms and previous sparse graph algorithms by Gabow, Gabow and\nWestermann and Hendrickson.', 'authors': 'StreinuIleana, TheranLouis', 'year': 2008, 'category': 'math.CO'}
+
+Збережено в data/arxiv_subset.parquet

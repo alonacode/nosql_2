@@ -1,0 +1,101 @@
+(.venv) (base) ➜  nosql_2 git:(main) ✗ python scripts/06_hybrid_search.py
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+
+########## Запит: 'BERT fine-tuning' ##########
+
+--- Топ-5 BM25 ---
+1. [score=11.4387] Size Does Matter (in P2P Live Streaming) (cs.NI, 2009)
+2. [score=10.5755] Improved community structure detection using a modified fine tuning
+  strategy (cs.CY, 2015)
+3. [score=10.2958] Self-Improving Algorithms (cs.DS, 2011)
+4. [score=10.1566] A characterization of fine words over a finite alphabet (math.CO, 2010)
+5. [score=10.0506] A possible low-level explanation of "temporal dynamics of brightness
+  induction and White's illusion" (cs.CV, 2009)
+
+--- Топ-5 Векторний пошук (Pinecone) ---
+1. [score=0.8835] Time Hopping technique for faster reinforcement learning in simulations (cs.AI, 2011)
+2. [score=0.8571] Collaborative Gain in Resource Sharing Communication Networks (cs.IT, 2009)
+3. [score=0.8546] Decentralized Knowledge and Learning in Strategic Multi-user
+  Communication (cs.GT, 2008)
+4. [score=0.8534] Prediction with expert advice for the Brier game (cs.LG, 2009)
+5. [score=0.8503] Weak Evolvability Equals Strong Evolvability (cs.AI, 2010)
+
+--- Топ-5 Гібридний (RRF) ---
+1. [rrf=0.0164] Size Does Matter (in P2P Live Streaming) (cs.NI, 2009)
+2. [rrf=0.0164] Time Hopping technique for faster reinforcement learning in simulations (cs.AI, 2011)
+3. [rrf=0.0161] Improved community structure detection using a modified fine tuning
+  strategy (cs.CY, 2015)
+4. [rrf=0.0161] Collaborative Gain in Resource Sharing Communication Networks (cs.IT, 2009)
+5. [rrf=0.0159] Self-Improving Algorithms (cs.DS, 2011)
+
+########## Запит: 'Yann LeCun convolutional networks' ##########
+
+--- Топ-5 BM25 ---
+1. [score=13.5283] Network error correction for unit-delay, memory-free networks using
+  convolutional codes (cs.IT, 2009)
+2. [score=12.3413] Convolutional Entanglement Distillation (quant-ph, 2010)
+3. [score=12.1370] Entanglement-Assisted Quantum Convolutional Coding (quant-ph, 2010)
+4. [score=11.6052] Convolutional codes from units in matrix and group rings (cs.IT, 2007)
+5. [score=11.5312] Receding horizon decoding of convolutional codes (cs.IT, 2009)
+
+--- Топ-5 Векторний пошук (Pinecone) ---
+1. [score=0.8693] Random DFAs are Efficiently PAC Learnable (cs.LG, 2009)
+2. [score=0.8650] Using SLP Neural Network to Persian Handwritten Digits Recognition (cs.CV, 2010)
+3. [score=0.8560] Functional Multi-Layer Perceptron: a Nonlinear Tool for Functional Data
+  Analysis (cs.NE, 2007)
+4. [score=0.8534] Cross-Task Knowledge-Constrained Self Training (cs.LG, 2009)
+5. [score=0.8533] Multi-Layer Perceptrons and Symbolic Data (cs.NE, 2008)
+
+--- Топ-5 Гібридний (RRF) ---
+1. [rrf=0.0164] Network error correction for unit-delay, memory-free networks using
+  convolutional codes (cs.IT, 2009)
+2. [rrf=0.0164] Random DFAs are Efficiently PAC Learnable (cs.LG, 2009)
+3. [rrf=0.0161] Convolutional Entanglement Distillation (quant-ph, 2010)
+4. [rrf=0.0161] Using SLP Neural Network to Persian Handwritten Digits Recognition (cs.CV, 2010)
+5. [rrf=0.0159] Entanglement-Assisted Quantum Convolutional Coding (quant-ph, 2010)
+
+########## Запит: 'making computers understand human emotions from text' ##########
+
+--- Топ-5 BM25 ---
+1. [score=20.6998] Emotion capture based on body postures and movements (cs.HC, 2007)
+2. [score=18.7679] Modeling the Experience of Emotion (cs.AI, 2009)
+3. [score=18.3601] Ontology-Based Annotation of Multimedia Language Data for the Semantic
+  Web (cs.DL, 2009)
+4. [score=16.8565] On the Development of Text Input Method - Lessons Learned (cs.CL, 2007)
+5. [score=15.4378] Faith in the Algorithm, Part 1: Beyond the Turing Test (cs.CY, 2010)
+
+--- Топ-5 Векторний пошук (Pinecone) ---
+1. [score=0.8818] Identification of parameters underlying emotions and a classification of
+  emotions (cs.AI, 2008)
+2. [score=0.8739] Modeling the Experience of Emotion (cs.AI, 2009)
+3. [score=0.8730] Emotion capture based on body postures and movements (cs.HC, 2007)
+4. [score=0.8608] A Computational Study on Emotions and Temperament in Multi-Agent Systems (cs.AI, 2008)
+5. [score=0.8498] Fuzzy inference based mentality estimation for eye robot agent (cs.RO, 2009)
+
+--- Топ-5 Гібридний (RRF) ---
+1. [rrf=0.0323] Emotion capture based on body postures and movements (cs.HC, 2007)
+2. [rrf=0.0323] Modeling the Experience of Emotion (cs.AI, 2009)
+3. [rrf=0.0313] Identification of parameters underlying emotions and a classification of
+  emotions (cs.AI, 2008)
+4. [rrf=0.0159] Ontology-Based Annotation of Multimedia Language Data for the Semantic
+  Web (cs.DL, 2009)
+5. [rrf=0.0156] On the Development of Text Input Method - Lessons Learned (cs.CL, 2007)
+
+
+=== Вплив параметра k в RRF (k=60 vs k=1) ===
+
+--- RRF з k=1 для 'BERT fine-tuning' ---
+1. [rrf=0.5000] Size Does Matter (in P2P Live Streaming) (cs.NI, 2009)
+2. [rrf=0.5000] Time Hopping technique for faster reinforcement learning in simulations (cs.AI, 2011)
+3. [rrf=0.3333] Improved community structure detection using a modified fine tuning
+  strategy (cs.CY, 2015)
+4. [rrf=0.3333] Collaborative Gain in Resource Sharing Communication Networks (cs.IT, 2009)
+5. [rrf=0.2500] Self-Improving Algorithms (cs.DS, 2011)
+
+--- RRF з k=60 для 'BERT fine-tuning' ---
+1. [rrf=0.0164] Size Does Matter (in P2P Live Streaming) (cs.NI, 2009)
+2. [rrf=0.0164] Time Hopping technique for faster reinforcement learning in simulations (cs.AI, 2011)
+3. [rrf=0.0161] Improved community structure detection using a modified fine tuning
+  strategy (cs.CY, 2015)
+4. [rrf=0.0161] Collaborative Gain in Resource Sharing Communication Networks (cs.IT, 2009)
+5. [rrf=0.0159] Self-Improving Algorithms (cs.DS, 2011)

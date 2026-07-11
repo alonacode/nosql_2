@@ -1,0 +1,11 @@
+(.venv) (base) ➜  nosql_2 git:(main) ✗ python scripts/02_embed.py
+Завантажено записів: 10000
+Завантажуємо модель allenai/specter2_base...
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Batches: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [58:06<00:00, 22.21s/it]
+
+Оброблено текстів: 10000
+Розмірність ембеддингів: 768
+Норма першого ембеддингу: 1.0000
+
+Збережено в embeddings/embeddings.npy
