@@ -289,8 +289,6 @@ L2 top-5 == Cosine top-5: True
 | `Yann LeCun convolutional networks` | Network error correction... convolutional codes | Random DFAs are Efficiently PAC Learnable | Network error correction... convolutional codes |
 | `making computers understand human emotions from text` | Emotion capture based on body postures | Identification of parameters underlying emotions | Emotion capture based on body postures |
 
-*Гібридний пошук комбінує сильні сторони обох методів: точний пошук термінів від BM25 і семантичне розуміння від векторного пошуку.*
-
 ---
 
 ## Частина 6 — Аналіз і висновки
